@@ -1,4 +1,4 @@
-# Hi, I'm Rishika 👋
+# Hi, I'm Rishika 
 
 **AI Solutions Engineer — Fintech & Payments.** I build agentic AI systems and the payment integrations they run on.
 
